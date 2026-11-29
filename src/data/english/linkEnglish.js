@@ -9,6 +9,10 @@ export const linkEnglish = [
         sources: '🔥 30 корисних фра',
         url: 'https://www.youtube.com/watch?v=fdfZOgn8xj0&t=146s',
       },
+      {
+        sources: '⏳ 12 часів',
+        url: 'https://www.youtube.com/watch?v=fTyC6Dn-o60',
+      },
     ],
     images: [img('images/english/')],
   },
