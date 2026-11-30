@@ -17,6 +17,21 @@ export const linkEnglish = [
     images: [img('images/english/')],
   },
   {
+    id: 2,
+    title: 'І.Кристалінська',
+    requirements: [' '],
+    links: [
+      {
+        sources: '❔ Питання',
+        url: 'https://www.youtube.com/watch?v=IOj24B-Tta0&list=PLIJzF-MnnFyQLVOQY1w50BQPpDqUOBiRi&index=1',
+      },
+      {
+        sources: '',
+        url: '',
+      },
+    ],
+  },
+  {
     id: 99,
     title: '',
     requirements: [' '],
