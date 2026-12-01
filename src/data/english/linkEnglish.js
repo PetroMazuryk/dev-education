@@ -26,8 +26,8 @@ export const linkEnglish = [
         url: 'https://www.youtube.com/watch?v=IOj24B-Tta0&list=PLIJzF-MnnFyQLVOQY1w50BQPpDqUOBiRi&index=1',
       },
       {
-        sources: '',
-        url: '',
+        sources: '🧩 Модальні',
+        url: 'https://www.youtube.com/watch?v=rx-SJSXK7pU&t=735s',
       },
     ],
   },
