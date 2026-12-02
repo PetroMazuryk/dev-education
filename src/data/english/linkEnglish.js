@@ -29,6 +29,10 @@ export const linkEnglish = [
         sources: '🧩 Модальні',
         url: 'https://www.youtube.com/watch?v=rx-SJSXK7pU&t=735s',
       },
+      {
+        sources: '🔤  Артиклі',
+        url: 'https://www.youtube.com/watch?v=dP5sUioppUM&t=405s',
+      },
     ],
   },
   {
