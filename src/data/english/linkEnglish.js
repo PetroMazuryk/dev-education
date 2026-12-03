@@ -33,6 +33,10 @@ export const linkEnglish = [
         sources: '🔤  Артиклі',
         url: 'https://www.youtube.com/watch?v=dP5sUioppUM&t=405s',
       },
+      {
+        sources: '🛑 Заперечення',
+        url: 'https://www.youtube.com/watch?v=7SOov5fsGfc',
+      },
     ],
   },
   {
