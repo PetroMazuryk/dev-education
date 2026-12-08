@@ -175,6 +175,13 @@ Oil filter KAMOKA №F101601  — 200 грн 14.10.25 / 250 грн 16.11.26 ма
     images: [img('images/home/')],
   },
   {
+    id: 12,
+    title: 'Авторозбірки для Volkswagen',
+    requirements: [''],
+
+    images: [img('images/home/')],
+  },
+  {
     id: 99,
     title: 'Назва',
     requirements: [''],
