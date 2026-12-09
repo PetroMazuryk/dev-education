@@ -277,6 +277,14 @@ export const work_SA24 = [
     description: ``,
   },
   {
+    id: 21,
+    title: 'LT-24 Test set',
+    requirements: ['', '', '', ''],
+    starterCode: ``,
+    solution: ``,
+    description: ``,
+  },
+  {
     id: 99,
     title: '',
     requirements: ['', '', '', ''],
