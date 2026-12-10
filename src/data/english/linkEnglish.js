@@ -22,8 +22,8 @@ export const linkEnglish = [
     requirements: [' '],
     links: [
       {
-        sources: '❔ Питання',
-        url: 'https://www.youtube.com/watch?v=IOj24B-Tta0&list=PLIJzF-MnnFyQLVOQY1w50BQPpDqUOBiRi&index=1',
+        sources: '❔ Часи',
+        url: 'https://www.youtube.com/watch?v=KjMdgbAsDlY',
       },
       {
         sources: '🧩 Модальні',
@@ -36,6 +36,17 @@ export const linkEnglish = [
       {
         sources: '🛑 Заперечення',
         url: 'https://www.youtube.com/watch?v=7SOov5fsGfc',
+      },
+    ],
+  },
+  {
+    id: 3,
+    title: 'Хілтон',
+    requirements: [' '],
+    links: [
+      {
+        sources: '⏱️ 20 хв',
+        url: 'https://www.youtube.com/watch?v=IRzTC8ho6xg',
       },
     ],
   },
