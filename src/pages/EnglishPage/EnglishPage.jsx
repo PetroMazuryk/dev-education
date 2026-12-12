@@ -8,6 +8,7 @@ import { songs } from '../../data/english/songs';
 import { trading } from '../../data/english/trading';
 import { fpv } from '../../data/english/fpv';
 import { linkEnglish } from '../../data/english/linkEnglish';
+import { concept } from '../../data/english/concept';
 
 import styles from './EnglishPage.module.css';
 
@@ -18,6 +19,7 @@ const englishData = {
   trading: trading,
   fpv: fpv,
   linkEnglish: linkEnglish,
+  concept: concept,
 };
 
 const EnglishPage = () => {
