@@ -74,6 +74,7 @@ Oil filter KAMOKA №F101601  — 200 грн 14.10.25 / 250 грн 16.11.26 ма
       img('images/auto/polishing_1.jpg'),
       img('images/auto/anti-rust_1.jpg'),
       img('images/auto/farecla.png'),
+      img('images/auto/bloc.png'),
     ],
   },
   {
