@@ -298,6 +298,17 @@ export const work_SA24 = [
     description: ``,
   },
   {
+    id: 22,
+    title: ' SA-24 Значення показників по модулях ',
+    requirements: ['', '', '', ''],
+    tableData: {
+      '10 мл': {
+        module1: { station: '2229', copier: '9584' },
+        module2: { station: '1393', copier: '9570' },
+      },
+    },
+  },
+  {
     id: 99,
     title: '',
     requirements: ['', '', '', ''],

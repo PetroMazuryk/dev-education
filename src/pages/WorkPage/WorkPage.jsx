@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { LessonBlock } from '../../components/LessonBlock/LessonBlock';
 import { DepartmentSelect } from '../../components/DepartmentSelect/DepartmentSelect';
+import { TableBlok } from '../../components/TableBlok/TableBlok';
 
 import { work_SA24 } from '../../data/work/sa-24';
 import { maint } from '../../data/work/maint';
@@ -50,7 +51,15 @@ const WorkPage = () => {
       )}
 
       {filteredWork.map((task) => (
-        <LessonBlock key={task.id} task={task} />
+        <div key={task.id}>
+          <LessonBlock task={task} />
+
+          {task.tableData && (
+            <div style={{ maxWidth: '700px', margin: '0 auto' }}>
+              <TableBlok item={task} />
+            </div>
+          )}
+        </div>
       ))}
     </main>
   );
