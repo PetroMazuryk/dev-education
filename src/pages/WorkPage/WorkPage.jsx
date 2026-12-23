@@ -8,7 +8,7 @@ import { maint } from '../../data/work/maint';
 import { screen } from '../../data/work/screen';
 import { maintQuestions } from '../../data/work/maintQuestions';
 import { bosch_KLD_1042 } from '../../data/work/bosch-KLD-1042';
-import { home_appliance } from '../../data/work/home_appliance ';
+import { home_appliance } from '../../data/work/home_appliance';
 import { auto } from '../../data/work/auto';
 import { village } from '../../data/village/village';
 import { bicycle } from '../../data/bicycle/bicycle';
