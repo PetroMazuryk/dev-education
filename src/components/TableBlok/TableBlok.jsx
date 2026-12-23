@@ -13,8 +13,6 @@ export const TableBlok = ({ item }) => {
 
   return (
     <div style={{ margin: '10px 0' }}>
-      <h3>{item.title}</h3>
-
       <table style={{ width: '100%', borderCollapse: 'collapse' }}>
         <thead>
           <tr style={{ backgroundColor: '#f4eeee' }}>

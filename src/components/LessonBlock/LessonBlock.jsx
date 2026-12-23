@@ -1,5 +1,6 @@
 import { CodeBlock } from '../CodeBlock/CodeBlock';
 import { InlineCode } from '../InlineCode/InlineCode';
+import { TableBlok } from '../../components/TableBlok/TableBlok';
 import { Image } from '../Image/Image';
 
 import styles from './LessonBlock.module.css';
@@ -79,6 +80,12 @@ export const LessonBlock = ({ task }) => {
           {images.map((img, index) => (
             <Image key={index} src={img} alt={`img-${index}`} />
           ))}
+        </div>
+      )}
+
+      {task.tableData && (
+        <div style={{ maxWidth: '700px', margin: '0 auto' }}>
+          <TableBlok item={task} />
         </div>
       )}
     </section>
