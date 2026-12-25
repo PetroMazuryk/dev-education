@@ -13,6 +13,10 @@ export const linkEnglish = [
         sources: '⏳ 12 часів',
         url: 'https://www.youtube.com/watch?v=fTyC6Dn-o60',
       },
+      {
+        sources: '❔ 15 питань',
+        url: 'https://www.youtube.com/watch?v=2GgisXBYMbw',
+      },
     ],
     images: [img('images/english/')],
   },
