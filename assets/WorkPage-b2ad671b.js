@@ -1,4 +1,4 @@
-import{i as e,r as m,j as t}from"./index-f432bb86.js";import{D as l,L as u}from"./DepartmentSelect-ff1ad520.js";const d=[{id:1,title:"SA-24 Світловий потік з чашками 2 кам / 3 кам: ",requirements:[" "],starterCode:`1 мл, 2 мл -  50 000 / 70 000 Lux
+import{i as e,r as m,j as t}from"./index-b3fc6409.js";import{D as l,L as u}from"./DepartmentSelect-c0624e06.js";const d=[{id:1,title:"SA-24 Світловий потік з чашками 2 кам / 3 кам: ",requirements:[" "],starterCode:`1 мл, 2 мл -  50 000 / 70 000 Lux
 5 мл – 70 000 / 95 000 Lux
 10 мл -  100 000 / 130 000 Lux
 без чашок > 200 000 Lux
