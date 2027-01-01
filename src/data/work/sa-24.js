@@ -303,6 +303,10 @@ export const work_SA24 = [
     title: ' SA-24 Значення показників по модулях ',
     requirements: ['', '', '', ''],
     tableData: {
+      '2 мл': {
+        module1: { station: '', copier: '9808' },
+        module2: { station: '2554', copier: '9819' },
+      },
       '10 мл': {
         module1: { station: '2229', copier: '9584' },
         module2: { station: '1393', copier: '9570' },
